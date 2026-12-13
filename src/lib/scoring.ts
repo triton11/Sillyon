@@ -26,10 +26,10 @@ export type Verdict = {
 };
 
 const NOVELTY: Record<Novelty, Grade> = {
-  real: { label: "That's just a real thing", points: 0 },
-  too_similar: { label: "Basically a real thing", points: 15 },
-  reminiscent: { label: "Smells a little real", points: 60 },
-  novel: { label: "Gloriously made up", points: 100 },
+  real: { label: "Not rare. It exists.", points: 0 },
+  too_similar: { label: "Common knockoff", points: 15 },
+  reminiscent: { label: "Rare-ish", points: 60 },
+  novel: { label: "So rare it doesn't exist", points: 100 },
 };
 
 const PLAUSIBILITY: Grade[] = [

@@ -164,7 +164,7 @@ export default function Game() {
   async function share() {
     if (!puzzle) return;
     const text =
-      `🎢 Sillyon #${puzzle.number} — ${feet}/${MAX_FEET} ft\n` +
+      `🎢 Sillyon #${puzzle.number} — ${feet}/${MAX_FEET} ft (answers too rare to exist)\n` +
       run.entries.map((e) => emojiFor(e.verdict.total)).join("") +
       `\n${window.location.origin}`;
     try {
@@ -193,9 +193,9 @@ export default function Game() {
           <p>{ui.introBody}</p>
           <ul className="grid grid-cols-2 gap-3 text-sm">
             <li className="rounded-xl bg-teal/10 p-3">
-              <b className="text-teal">Does it exist?</b>
+              <b className="text-teal">How rare is it?</b>
               <br />
-              Up to 100 ft if you truly made it up.
+              Up to 100 ft if it&apos;s so rare it doesn&apos;t exist.
             </li>
             <li className="rounded-xl bg-gold/20 p-3">
               <b className="text-navy">Could it exist?</b>
@@ -305,7 +305,7 @@ function VerdictCard({ v, onNext, nextLabel }: { v: Verdict; onNext: () => void;
 function Grades({ v }: { v: Verdict }) {
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-left">
-      <Meter title="Does it exist?" grade={v.novelty} color="bg-teal" />
+      <Meter title="How rare is it?" grade={v.novelty} color="bg-teal" />
       <Meter title="Could it exist?" grade={v.plausibility} color="bg-gold" />
     </div>
   );
@@ -413,7 +413,16 @@ function Shell({ number, children }: { number?: number; children?: React.ReactNo
         </p>
       </header>
       {children}
-      <footer className="pt-6 text-center text-xs opacity-60">{footer}</footer>
+      <footer className="pt-6 text-center text-xs opacity-60 space-y-1">
+        <p>{footer}</p>
+        <p className="text-[10px]">
+          A fan-made joke, not affiliated with{" "}
+          <a href="https://krillion.io" target="_blank" rel="noopener noreferrer" className="underline">
+            Krillion
+          </a>
+          . Go play the real one too.
+        </p>
+      </footer>
     </main>
   );
 }
