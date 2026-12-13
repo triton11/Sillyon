@@ -51,6 +51,17 @@ export default function LiftHill({ feet, stops, totalStops, finished = false, ju
         })}
         <line x1="315" y1="40" x2="315" y2="180" stroke="#2e294e" strokeOpacity="0.2" strokeWidth="2" />
 
+        {/* crooked warning sign */}
+        <g transform="translate(150 150) rotate(-5)">
+          <line x1="37" y1="18" x2="37" y2="32" stroke="#2e294e" strokeWidth="2" />
+          <rect x="0" y="0" width="74" height="18" rx="2" fill="#fffdf8" stroke="#2e294e" strokeWidth="1.5" />
+          <text x="37" y="12" textAnchor="middle" fontSize="7" fill="#d7263d" fontFamily="var(--font-display)">
+            RIDE AT OWN RISK
+          </text>
+        </g>
+        {/* duct-tape patch on the track */}
+        <rect x="118" y="114" width="14" height="7" fill="#9ca3af" opacity=".85" transform="rotate(-27 125 117)" />
+
         <path
           d={`M ${START.x} ${START.y} L ${CREST.x} ${CREST.y} Q 318 20 330 50 L ${DROP_END.x + 3} 180`}
           fill="none"

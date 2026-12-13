@@ -26,18 +26,18 @@ export type Verdict = {
 };
 
 const NOVELTY: Record<Novelty, Grade> = {
-  real: { label: "Already on the midway", points: 0 },
-  too_similar: { label: "Seen it at the fair", points: 15 },
-  reminiscent: { label: "Familiar ride, fresh paint", points: 60 },
-  novel: { label: "Brand-new attraction", points: 100 },
+  real: { label: "Already exists. Shocking.", points: 0 },
+  too_similar: { label: "Knockoff detected", points: 15 },
+  reminiscent: { label: "Suspiciously familiar", points: 60 },
+  novel: { label: "Genuinely new (we checked)", points: 100 },
 };
 
 const PLAUSIBILITY: Grade[] = [
-  { label: "Pure funhouse fantasy", points: 10 },
-  { label: "Wobbly ride", points: 30 },
+  { label: "Physics filed a complaint", points: 10 },
+  { label: "Held together with tape", points: 30 },
   { label: "Might pass inspection", points: 55 },
-  { label: "Solid engineering", points: 80 },
-  { label: "Built to last", points: 100 },
+  { label: "Disturbingly reasonable", points: 80 },
+  { label: "Someone's patenting this", points: 100 },
 ];
 
 export const MAX_PER_QUESTION = 200;
@@ -50,7 +50,7 @@ export function score(a: Assessment): Pick<Verdict, "total" | "novelty" | "plaus
   if (a.manipulation_attempt || !a.fits_category) {
     return {
       total: 0,
-      novelty: { key: "disqualified", label: a.manipulation_attempt ? "Nice try, pal" : "Wrong ride entirely", points: 0 },
+      novelty: { key: "disqualified", label: a.manipulation_attempt ? "Bribery is extra" : "Wrong line, pal", points: 0 },
       plausibility: { level: 0, label: "Not inspected", points: 0 },
     };
   }
@@ -59,7 +59,7 @@ export function score(a: Assessment): Pick<Verdict, "total" | "novelty" | "plaus
   // "Could it exist" only pays out for things that don't already exist.
   const p =
     a.exists === "real"
-      ? { label: "It's real, so no prize", points: 0 }
+      ? { label: "It's real. No prize.", points: 0 }
       : a.exists === "too_similar"
         ? { label: PLAUSIBILITY[level - 1].label, points: Math.round(PLAUSIBILITY[level - 1].points / 2) }
         : PLAUSIBILITY[level - 1];
@@ -71,12 +71,12 @@ export function score(a: Assessment): Pick<Verdict, "total" | "novelty" | "plaus
 }
 
 // Recorded client-side when the clock runs out with nothing to submit.
-export function timeoutVerdict(): Verdict {
+export function timeoutVerdict(quip: string): Verdict {
   return {
     total: 0,
-    novelty: { key: "disqualified", label: "Time's up", points: 0, reason: "No answer before the clock ran out." },
+    novelty: { key: "disqualified", label: "Ride closed", points: 0, reason: "No answer before the clock ran out. Rules are rules." },
     plausibility: { level: 0, label: "Not inspected", points: 0 },
-    quip: "The gates swung shut before you climbed aboard, pal!",
+    quip,
     closestReal: null,
   };
 }
@@ -101,10 +101,10 @@ export function quipBucket(total: number): string {
 }
 
 export const RANKS = [
-  { minFeet: 530, name: "Strata Legend" },
-  { minFeet: 445, name: "Hypercoaster" },
-  { minFeet: 360, name: "Corkscrew Captain" },
-  { minFeet: 260, name: "Wooden Wonder" },
-  { minFeet: 130, name: "Kiddie Coaster" },
-  { minFeet: 0, name: "Ticket Taker" },
+  { minFeet: 530, name: "Legally Distinct Legend" },
+  { minFeet: 445, name: "Season Pass Holder" },
+  { minFeet: 360, name: "Funnel Cake Veteran" },
+  { minFeet: 260, name: "Mildly Nauseous" },
+  { minFeet: 130, name: "Kiddie Ride Regular" },
+  { minFeet: 0, name: "Lost and Found" },
 ];

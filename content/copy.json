@@ -1,142 +1,159 @@
 {
   "tierQuips": {
     "0": [
-      "Ah, that one's stalled on the lift hill. Give it another spin, friend!",
-      "The gears are grinding on that one. Nothing a little imagination won't fix.",
-      "Folks, that answer has left the station without its wheels.",
-      "Hmm, the ride operator says this one's not running today.",
-      "Close, but this contraption is still out of order, pal.",
-      "That idea went up the lift hill and came straight back down.",
-      "The safety inspector just frowned at this one. Try again!",
-      "Nope, the coaster won't budge on that. Polish it up and roll again."
+      "Your answer is about as real as my lunch break. Next.",
+      "That's not even in the same zip code as an idea. Try again.",
+      "I've seen better answers from a carousel horse. Barely.",
+      "Nothing. You gave me nothing, wrapped in confidence.",
+      "Off-topic, and somehow off-planet too. Impressive, honestly.",
+      "This doesn't exist, and nobody could ever build it. Pass.",
+      "Did you just describe the parking lot? That's not a ride.",
+      "Zero feet. The lift hill is staring at you in disappointment."
     ],
     "15": [
-      "I've seen that one at every county fair since the Stone Age, friend.",
-      "Ladies and gentlemen, a classic! A bit dusty, but a classic.",
-      "That's a fairground favorite, and the cotton candy's been stale since.",
-      "Mm-hmm, I know that prize. Won it myself a long time ago.",
-      "Bless your heart, that one's older than the carousel horses.",
-      "Friend, that's the sort of thing you win at a ring toss booth.",
-      "Hate to say it, but the whole midway's seen that one before.",
-      "Solid effort, though it's been sitting in the fair lost-and-found."
+      "Oh, a knockoff. Cute. The original has better paint.",
+      "Close to something real, but the real one has working brakes.",
+      "It's a copy of a copy. We had one of those in the gift shop.",
+      "Derivative, but at least it's trying. Mostly trying.",
+      "Sure, if the original was made out of cardboard and wishes.",
+      "This is the generic version. The name version is also worse, but cheaper.",
+      "I've seen this before, but the cheap version fell off the ride.",
+      "A knockoff of something real. Honest, at least about being fake."
     ],
     "30": [
-      "Whoa, that one wobbles a bit, but the rails are holding for now!",
-      "A little squeaky on the turns, but I'll allow it, partner.",
-      "Hold onto your hat, that idea takes a few bumps on the way up.",
-      "Shaky, shaky! Tighten a bolt or two and you've got a ride.",
-      "That's got personality, and maybe a loose screw or three.",
-      "Not bad for a first lap. Let's see the wobble come out.",
-      "The lift hill groaned on that one, but it kept on climbing.",
-      "A bumpy ride, sure, but folks will line up for the thrill."
+      "Weak. Like the cup holders on every ride here.",
+      "Half an idea wearing a fake mustache.",
+      "It's giving 'sounds plausible if you squint at the sign.'",
+      "Sure. And I'm the Chief Executive of Pudding. Next.",
+      "Meh. Even the ticket booth looks more convincing.",
+      "This answer has the structural integrity of a funnel cake.",
+      "Could exist, I suppose, if nobody checked. Which is the park's whole policy.",
+      "Weak effort. I'm docking you for the vibes alone."
     ],
     "60": [
-      "Now that's a respectable attraction, the kind folks wait in line for!",
-      "Sturdy as an oak bench, and twice as fun to sit on.",
-      "Smooth rails, happy riders, and a wink of mischief. Well done!",
-      "That one's got the whole midway talking, friend.",
-      "Bang-up idea, the sort of thing that sells out by noon.",
-      "Strong, clever, and a little cheeky. My kind of ride.",
-      "The crowd's gasping, the tickets are flying. Good show!",
-      "You've built yourself a proper attraction there, partner."
+      "Okay. Not great, not terrible, like the lukewarm nacho cheese.",
+      "Okay. I can picture it, and it's not going to hurt anyone. Probably.",
+      "Fine. That one passes the sniff test, which is our highest bar.",
+      "Okay, I'll allow it. Put a sticker on it and move on.",
+      "Decent. I still wouldn't ride it, but I'd sign the form.",
+      "Acceptable. The park has approved worse, and I've signed those too.",
+      "Okay. It could exist. That's the nicest thing I've said today.",
+      "Passable. The paperwork is a mess, but the idea is standing up."
     ],
     "85": [
-      "Ladies and gentlemen, the crowd is on its feet for this one!",
-      "Folks, that's the kind of idea they'll be humming on the way home.",
-      "The brass band just struck up for you. Magnificent!",
-      "Now that gets the whole grandstand hollering, pal.",
-      "Yes indeed, that's a showstopper worthy of top billing.",
-      "The cotton candy vendor is weeping with joy. Splendid work!",
-      "Crowd pleaser for sure, and a bit of a showoff too, I'll say.",
-      "You've stolen the spotlight from the elephant act. Bravo!"
+      "Good. Don't tell the management, they'll want to charge for it.",
+      "Hmm. That's actually decent, which makes me suspicious.",
+      "Good. I checked the bolts, and somehow they're all there.",
+      "This one could exist, and that's the scariest thing I've heard all week.",
+      "Good. Better than the rest of this park, which is a low bar.",
+      "Solid. I'd put it on a ride, and I'd only mildly regret it.",
+      "Nice. Our legal team would hate it, which means it's probably good.",
+      "Good. I'm writing it down, which I never do for anything."
     ],
     "100": [
-      "A Golden Ticket! Only the finest idea in the whole fairground earns one.",
-      "Stop the carousel, folks, we've got a Golden Ticket winner!",
-      "Pure brilliance, friend. The gold-plated lever is yours to pull.",
-      "Mercy, that's the grandest idea I've heard all season!",
-      "The Inspector is speechless, and that never happens, partner.",
-      "Front of the line, VIP wristband, and a standing ovation for you!",
-      "That's the kind of idea that gets the carousel named after it.",
-      "Golden, glittering, and absolutely unbeatable. Take a bow!"
+      "Fine. It's good. Don't tell anyone I said that.",
+      "Great. Ugh. I hate how great that is. Put it on the lift hill.",
+      "Okay, that's excellent, and I resent every word of it.",
+      "Brilliant. Grudgingly. The corn dog budget has been reallocated to this.",
+      "That's great. I'm going to need a minute and a corn dog.",
+      "Excellent. I'd ride it twice, and I don't ride anything twice.",
+      "Great. Now I have to fill out a commendation form. Thanks a lot.",
+      "Fine. Magnificent. Please leave before I say something nice again."
     ]
-  },
-  "tierBlurbs": {
-    "0": "Out of Order means the idea stalled, so your car stays put.",
-    "15": "Seen It at the Fair means it's familiar, for a small lift.",
-    "30": "Wobbly Ride means a shaky start that still climbs a little.",
-    "60": "Solid Attraction means a sturdy idea that climbs nicely.",
-    "85": "Crowd Pleaser means a big hit that lifts your car high.",
-    "100": "Golden Ticket means the top prize and a full-throttle climb."
   },
   "ranks": [
     {
       "minFeet": 0,
-      "name": "Ticket Taker",
-      "blurb": "Welcome aboard, rider! Every legend starts by buying a ticket."
+      "name": "Lost and Found",
+      "blurb": "You found the park. Nobody's sure how, and we'd like it back."
     },
     {
       "minFeet": 130,
-      "name": "Kiddie Coaster",
-      "blurb": "Look at you go, rider! Your first real climb up the lift hill."
+      "name": "Kiddie Ride Regular",
+      "blurb": "Tall enough for the small rides. Honestly, that's a skill."
     },
     {
       "minFeet": 260,
-      "name": "Wooden Wonder",
-      "blurb": "Splinters and thrills! You're riding with the big boys now."
+      "name": "Mildly Nauseous",
+      "blurb": "The ride makes you feel something now. That's progress, I guess."
     },
     {
       "minFeet": 360,
-      "name": "Corkscrew Captain",
-      "blurb": "Hold on tight, Captain, you've mastered every loop in the park."
+      "name": "Funnel Cake Veteran",
+      "blurb": "Your sugar-stained shirt has earned a commemorative pin. Nobody's making one."
     },
     {
       "minFeet": 445,
-      "name": "Hypercoaster",
-      "blurb": "Mercy! Your car is nearly skyscraper-high. Don't look down, pal."
+      "name": "Season Pass Holder",
+      "blurb": "You return every weekend, and the staff has started to recognize your voice."
     },
     {
       "minFeet": 530,
-      "name": "Strata Legend",
-      "blurb": "Unbelievable! You've reached the clouds. The park is yours, legend."
+      "name": "Legally Distinct Legend",
+      "blurb": "Our lawyers are proud and slightly terrified of you. Congratulations."
     }
   ],
   "loadingLines": [
-    "Checking the safety bar…",
-    "Consulting the funhouse mirror…",
-    "Tightening the lift chain…",
-    "Counting the tickets twice…",
-    "Polishing the brass ring…",
-    "Asking the carousel horses…",
-    "Winding the ferris wheel…",
-    "Sniffing the cotton candy…",
-    "Testing the rickety bridge…",
-    "Shaking hands with the ringmaster…",
-    "Rolling out the red carpet…",
-    "Peeking behind the ticket booth…"
+    "Finding the Inspector's reading glasses…",
+    "Checking the bolts (most of them)…",
+    "Asking the manager for permission…",
+    "Waiting for the lift motor to warm up…",
+    "Filling out Form 27-B in triplicate…",
+    "Locating the emergency exit (it's a fence)…",
+    "Consulting the laminated safety manual…",
+    "Reheating the corn dog for the Inspector…",
+    "Tightening the duct tape on the track…",
+    "Waiting for the ride to stop shaking…",
+    "Confirming the ride is still attached…",
+    "Counting the refunds we have not issued…"
+  ],
+  "finePrint": [
+    "Sillyon is not responsible for lost dignity, items, or children.",
+    "Rides may pause without warning, or forever.",
+    "Duct tape is not a structural component. Please stop asking.",
+    "Management reserves the right to change everything, including the name, again.",
+    "Corn dogs are not a meal, and are not refundable.",
+    "The Inspector's opinions are his own and are not endorsed by anyone.",
+    "Height requirements are a suggestion. Your height is your problem.",
+    "No refunds for vibes. Vibes are sold as-is.",
+    "Safety is important to us. Not as important as the budget.",
+    "By entering, you agree that this sentence was written under duress."
+  ],
+  "parkSigns": [
+    "You must be this imaginative to ride",
+    "Now with 40% fewer incidents",
+    "Keep hands and doubts inside the car",
+    "Rides may be closed for vibes",
+    "Sorry, we're open. Mostly.",
+    "Ask an employee. Good luck finding one.",
+    "Wet paint, wet floor, wet everything",
+    "Enjoy your visit. Tolerate ours."
+  ],
+  "souvenirLines": [
+    "Your souvenir photo is available for $24.99.",
+    "Your souvenir photo is blurry. That's extra, too.",
+    "Add a commemorative keychain for just $19.99.",
+    "Your ride certificate is laminated for $5. Mandatory.",
+    "Feeling sad? Our sad-face photo package is $29.99.",
+    "Want the photo with the duct tape visible? It's an upgrade."
   ],
   "ui": {
-    "tagline": "Step right up! Invent a ride, ride it high.",
-    "introTitle": "Welcome to Sillyon, Rider!",
-    "introBody": "Each day, The Inspector asks you to name seven things that don't exist but sound real. Invent a convincing answer and it earns tickets. Tickets lift your roller-coaster car up the lift hill, one foot per ticket, all the way to 700 feet. Keep your ride moving and climb the ranks!",
-    "howToPlay": [
-      "Read the prompt, like 'Name a ...'",
-      "Invent something that sounds real.",
-      "The Inspector judges your idea and hands out tickets.",
-      "Tickets lift your car up the lift hill. Climb the ranks!"
-    ],
-    "answerPlaceholder": "Invent something that sounds real…",
-    "submitButton": "Send to the Inspector",
-    "nextButton": "Next prompt",
-    "finishButton": "Finish the ride",
-    "alreadyPlayedTitle": "You've already ridden today!",
-    "alreadyPlayedBody": "The park is closed for maintenance until tomorrow. Your ride is saved.",
-    "comeBackTomorrow": "Come back tomorrow for a new set of prompts!",
-    "shareButton": "Share your ride",
-    "copiedToast": "Copied to clipboard! Tell your friends.",
-    "errorJudge": "The Inspector got tangled up in the rigging. Please try again.",
-    "errorGeneric": "Something went wonky at the park. Give it another go.",
-    "tooLong": "Whoa, that's a long one! Trim it down a bit, friend.",
-    "tooShort": "That's a little short, rider. Give us a bit more to work with!"
+    "tagline": "Invent things. Get judged. No refunds.",
+    "introTitle": "Welcome! Ride at Your Own Risk",
+    "introBody": "Name things that don't exist but could. You are graded on 'does it exist?' and 'could it exist?' You get 2 minutes per prompt. Each good answer adds height to the lift hill. Don't waste it.",
+    "boardButton": "Board (At Own Risk)",
+    "answerPlaceholder": "Describe your totally real invention here...",
+    "submitButton": "Submit (At Your Risk)",
+    "nextButton": "Next Attraction",
+    "finishButton": "Head to the Gift Shop",
+    "comeBackTomorrow": "The park reopens tomorrow. Please don't cry about it.",
+    "shareButton": "Brag About It",
+    "copiedToast": "Copied. Go show someone your shame.",
+    "errorJudge": "The Inspector is on break. Try again in a moment.",
+    "errorGeneric": "Something broke. Shocking, I know. Try again.",
+    "tooLong": "Too long. Nobody reads that much on a roller coaster.",
+    "tooShort": "Too short. Even a ride needs more than a pebble.",
+    "rateLimited": "Slow down. This ride only holds so many riders today.",
+    "timeUpQuip": "Time's up. The ride is leaving without you, as usual."
   }
 }

@@ -35,7 +35,7 @@ const ERRORS: Record<string, string> = {
   too_short: ui.tooShort,
   too_long: ui.tooLong,
   judge_failed: ui.errorJudge,
-  rate_limited: "Easy there! The Inspector needs a breather. Try again in a bit.",
+  rate_limited: ui.rateLimited,
 };
 
 function useCountUp(target: number, ms = 900) {
@@ -119,7 +119,7 @@ export default function Game() {
     else {
       update({
         ...run,
-        entries: [...run.entries, { answer: TIMED_OUT_ANSWER, verdict: timeoutVerdict() }],
+        entries: [...run.entries, { answer: TIMED_OUT_ANSWER, verdict: timeoutVerdict(ui.timeUpQuip) }],
         questionStartedAt: undefined,
       });
       setAnswer("");
@@ -164,7 +164,7 @@ export default function Game() {
   async function share() {
     if (!puzzle) return;
     const text =
-      `🎢 Sillyon #${puzzle.number} — ${feet}/${MAX_FEET} ft\n` +
+      `🎢 Sillyon #${puzzle.number} — ${feet}/${MAX_FEET} ft (no refunds)\n` +
       run.entries.map((e) => emojiFor(e.verdict.total)).join("") +
       `\n${window.location.origin}`;
     try {
@@ -190,24 +190,21 @@ export default function Game() {
       {!run.started && idx === 0 ? (
         <section className="ticket p-6 space-y-4 pop">
           <h2 className="font-display text-xl text-cherry">{ui.introTitle}</h2>
-          <p>
-            Each day The Inspector calls out {QUESTIONS_PER_DAY} prompts. Invent something that fits but{" "}
-            <b>doesn&apos;t exist</b> — and sounds like it could. You&apos;re graded on two things:
-          </p>
+          <p>{ui.introBody}</p>
           <ul className="grid grid-cols-2 gap-3 text-sm">
             <li className="rounded-xl bg-teal/10 p-3">
               <b className="text-teal">Does it exist?</b>
               <br />
-              Up to 100 ft for something truly new.
+              Up to 100 ft if it&apos;s actually new. We check. Sometimes.
             </li>
             <li className="rounded-xl bg-gold/20 p-3">
               <b className="text-navy">Could it exist?</b>
               <br />
-              Up to 100 ft for something believable.
+              Up to 100 ft if it obeys physics and most local ordinances.
             </li>
           </ul>
-          <p className="text-sm">⏱️ You get 2 minutes per prompt — when the clock runs out, whatever you&apos;ve written goes to The Inspector.</p>
-          <Button onClick={() => update({ ...run, started: true })}>Board the ride 🎟️</Button>
+          <p className="text-xs opacity-70">⏱️ 2 minutes per prompt. When time&apos;s up, whatever you typed gets inspected. No refunds.</p>
+          <Button onClick={() => update({ ...run, started: true })}>{ui.boardButton}</Button>
         </section>
       ) : done ? (
         <>
@@ -293,7 +290,11 @@ function VerdictCard({ v, onNext, nextLabel }: { v: Verdict; onNext: () => void;
   return (
     <section className="ticket p-6 space-y-4 text-center pop relative overflow-hidden" aria-live="polite">
       {v.total >= 170 && <Confetti />}
-      <p className="text-xs uppercase tracking-[0.3em] opacity-70">The Inspector says</p>
+      <div className="text-[10px] uppercase tracking-[0.25em] opacity-70 border-b border-dashed border-navy/30 pb-2">
+        Official Ride Inspection · Form 404-B
+        <br />
+        Inspector #47 · Paid in corn dogs
+      </div>
       <div className="stamp inline-block font-display text-4xl text-cherry border-4 border-cherry rounded-xl px-4 py-1">
         +{total} FT
       </div>
@@ -372,6 +373,7 @@ function Results({
         </p>
         <p className="font-display text-lg">{rank.name}</p>
         {blurb && <p className="text-sm">{blurb}</p>}
+        <p className="text-xs italic opacity-70">{copy.souvenirLines[feet % copy.souvenirLines.length]}</p>
         <p className="text-2xl tracking-widest">{entries.map((e) => emojiFor(e.verdict.total)).join("")}</p>
         <Button onClick={onShare}>{copied ? ui.copiedToast : ui.shareButton}</Button>
         <p className="text-xs opacity-70 pt-2">{ui.comeBackTomorrow}</p>
@@ -395,20 +397,34 @@ function Results({
 }
 
 function Shell({ number, children }: { number?: number; children?: React.ReactNode }) {
+  // Deterministic picks (by puzzle number) so server and client render the same thing.
+  const n = number ?? 0;
+  const sign = copy.parkSigns[n % copy.parkSigns.length];
+  const fine = copy.finePrint[(n * 3) % copy.finePrint.length];
   return (
-    <main className="mx-auto max-w-xl px-4 pt-8 pb-16 space-y-5">
+    <main className="mx-auto max-w-xl px-4 pt-8 pb-10 space-y-5">
       <FerrisWheel />
       <header className="text-center space-y-1">
+        <p className="text-[10px] uppercase tracking-[0.3em] opacity-60">Est. 1974 · Under New Management (Again)</p>
         <div className="bulbs" />
-        <h1 className="font-display text-5xl text-cherry tracking-wide marquee">SILLYON</h1>
+        <h1 className="font-display text-5xl text-cherry tracking-wide marquee">
+          SILLY<span className="flicker">O</span>N<sup className="text-lg align-super">™</sup>
+        </h1>
         <p className="text-sm">
           {ui.tagline}
           {number ? ` · #${number}` : ""}
         </p>
         <div className="bulbs" />
         <Bunting />
+        <p className="inline-block -rotate-2 rounded border-2 border-navy/40 bg-paper px-3 py-1 text-xs font-display shadow-sm">
+          {sign}
+        </p>
       </header>
       {children}
+      <footer className="pt-6 text-center text-[10px] leading-relaxed opacity-60">
+        <p>{fine}</p>
+        <p>Sillyon™ is a parody. No inspectors were properly compensated in the making of this game.</p>
+      </footer>
     </main>
   );
 }
