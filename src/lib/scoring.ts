@@ -26,18 +26,18 @@ export type Verdict = {
 };
 
 const NOVELTY: Record<Novelty, Grade> = {
-  real: { label: "Already exists. Shocking.", points: 0 },
-  too_similar: { label: "Knockoff detected", points: 15 },
-  reminiscent: { label: "Suspiciously familiar", points: 60 },
-  novel: { label: "Genuinely new (we checked)", points: 100 },
+  real: { label: "That's just a real thing", points: 0 },
+  too_similar: { label: "Basically a real thing", points: 15 },
+  reminiscent: { label: "Smells a little real", points: 60 },
+  novel: { label: "Gloriously made up", points: 100 },
 };
 
 const PLAUSIBILITY: Grade[] = [
-  { label: "Physics filed a complaint", points: 10 },
-  { label: "Held together with tape", points: 30 },
-  { label: "Might pass inspection", points: 55 },
-  { label: "Disturbingly reasonable", points: 80 },
-  { label: "Someone's patenting this", points: 100 },
+  { label: "Pure nonsense", points: 10 },
+  { label: "Mostly nonsense", points: 30 },
+  { label: "Plausible-ish", points: 55 },
+  { label: "Believable nonsense", points: 80 },
+  { label: "Suspiciously believable", points: 100 },
 ];
 
 export const MAX_PER_QUESTION = 200;
@@ -50,7 +50,7 @@ export function score(a: Assessment): Pick<Verdict, "total" | "novelty" | "plaus
   if (a.manipulation_attempt || !a.fits_category) {
     return {
       total: 0,
-      novelty: { key: "disqualified", label: a.manipulation_attempt ? "Bribery is extra" : "Wrong line, pal", points: 0 },
+      novelty: { key: "disqualified", label: a.manipulation_attempt ? "Nice try" : "Wrong category", points: 0 },
       plausibility: { level: 0, label: "Not inspected", points: 0 },
     };
   }
@@ -74,7 +74,7 @@ export function score(a: Assessment): Pick<Verdict, "total" | "novelty" | "plaus
 export function timeoutVerdict(quip: string): Verdict {
   return {
     total: 0,
-    novelty: { key: "disqualified", label: "Ride closed", points: 0, reason: "No answer before the clock ran out. Rules are rules." },
+    novelty: { key: "disqualified", label: "Time ran out", points: 0, reason: "Nothing was made up in time." },
     plausibility: { level: 0, label: "Not inspected", points: 0 },
     quip,
     closestReal: null,
@@ -101,10 +101,10 @@ export function quipBucket(total: number): string {
 }
 
 export const RANKS = [
-  { minFeet: 530, name: "Legally Distinct Legend" },
-  { minFeet: 445, name: "Season Pass Holder" },
+  { minFeet: 530, name: "Grand Master of Nonsense" },
+  { minFeet: 445, name: "Front-Row Screamer" },
   { minFeet: 360, name: "Funnel Cake Veteran" },
   { minFeet: 260, name: "Mildly Nauseous" },
   { minFeet: 130, name: "Kiddie Ride Regular" },
-  { minFeet: 0, name: "Lost and Found" },
+  { minFeet: 0, name: "Stuck at the Turnstile" },
 ];

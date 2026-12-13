@@ -59,9 +59,6 @@ export default function LiftHill({ feet, stops, totalStops, finished = false, ju
             RIDE AT OWN RISK
           </text>
         </g>
-        {/* duct-tape patch on the track */}
-        <rect x="118" y="114" width="14" height="7" fill="#9ca3af" opacity=".85" transform="rotate(-27 125 117)" />
-
         <path
           d={`M ${START.x} ${START.y} L ${CREST.x} ${CREST.y} Q 318 20 330 50 L ${DROP_END.x + 3} 180`}
           fill="none"

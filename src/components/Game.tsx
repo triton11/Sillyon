@@ -164,7 +164,7 @@ export default function Game() {
   async function share() {
     if (!puzzle) return;
     const text =
-      `🎢 Sillyon #${puzzle.number} — ${feet}/${MAX_FEET} ft (no refunds)\n` +
+      `🎢 Sillyon #${puzzle.number} — ${feet}/${MAX_FEET} ft\n` +
       run.entries.map((e) => emojiFor(e.verdict.total)).join("") +
       `\n${window.location.origin}`;
     try {
@@ -195,15 +195,15 @@ export default function Game() {
             <li className="rounded-xl bg-teal/10 p-3">
               <b className="text-teal">Does it exist?</b>
               <br />
-              Up to 100 ft if it&apos;s actually new. We check. Sometimes.
+              Up to 100 ft if you truly made it up.
             </li>
             <li className="rounded-xl bg-gold/20 p-3">
               <b className="text-navy">Could it exist?</b>
               <br />
-              Up to 100 ft if it obeys physics and most local ordinances.
+              Up to 100 ft if your nonsense is believable.
             </li>
           </ul>
-          <p className="text-xs opacity-70">⏱️ 2 minutes per prompt. When time&apos;s up, whatever you typed gets inspected. No refunds.</p>
+          <p className="text-xs opacity-70">⏱️ 2 minutes per prompt. When time&apos;s up, whatever you typed gets judged.</p>
           <Button onClick={() => update({ ...run, started: true })}>{ui.boardButton}</Button>
         </section>
       ) : done ? (
@@ -290,11 +290,7 @@ function VerdictCard({ v, onNext, nextLabel }: { v: Verdict; onNext: () => void;
   return (
     <section className="ticket p-6 space-y-4 text-center pop relative overflow-hidden" aria-live="polite">
       {v.total >= 170 && <Confetti />}
-      <div className="text-[10px] uppercase tracking-[0.25em] opacity-70 border-b border-dashed border-navy/30 pb-2">
-        Official Ride Inspection · Form 404-B
-        <br />
-        Inspector #47 · Paid in corn dogs
-      </div>
+      <p className="text-xs uppercase tracking-[0.3em] opacity-70">The Inspector has reviewed your nonsense</p>
       <div className="stamp inline-block font-display text-4xl text-cherry border-4 border-cherry rounded-xl px-4 py-1">
         +{total} FT
       </div>
@@ -373,7 +369,6 @@ function Results({
         </p>
         <p className="font-display text-lg">{rank.name}</p>
         {blurb && <p className="text-sm">{blurb}</p>}
-        <p className="text-xs italic opacity-70">{copy.souvenirLines[feet % copy.souvenirLines.length]}</p>
         <p className="text-2xl tracking-widest">{entries.map((e) => emojiFor(e.verdict.total)).join("")}</p>
         <Button onClick={onShare}>{copied ? ui.copiedToast : ui.shareButton}</Button>
         <p className="text-xs opacity-70 pt-2">{ui.comeBackTomorrow}</p>
@@ -400,16 +395,13 @@ function Shell({ number, children }: { number?: number; children?: React.ReactNo
   // Deterministic picks (by puzzle number) so server and client render the same thing.
   const n = number ?? 0;
   const sign = copy.parkSigns[n % copy.parkSigns.length];
-  const fine = copy.finePrint[(n * 3) % copy.finePrint.length];
+  const footer = copy.footerLines[n % copy.footerLines.length];
   return (
     <main className="mx-auto max-w-xl px-4 pt-8 pb-10 space-y-5">
       <FerrisWheel />
       <header className="text-center space-y-1">
-        <p className="text-[10px] uppercase tracking-[0.3em] opacity-60">Est. 1974 · Under New Management (Again)</p>
         <div className="bulbs" />
-        <h1 className="font-display text-5xl text-cherry tracking-wide marquee">
-          SILLY<span className="flicker">O</span>N<sup className="text-lg align-super">™</sup>
-        </h1>
+        <h1 className="font-display text-5xl text-cherry tracking-wide marquee">SILLYON</h1>
         <p className="text-sm">
           {ui.tagline}
           {number ? ` · #${number}` : ""}
@@ -421,10 +413,7 @@ function Shell({ number, children }: { number?: number; children?: React.ReactNo
         </p>
       </header>
       {children}
-      <footer className="pt-6 text-center text-[10px] leading-relaxed opacity-60">
-        <p>{fine}</p>
-        <p>Sillyon™ is a parody. No inspectors were properly compensated in the making of this game.</p>
-      </footer>
+      <footer className="pt-6 text-center text-xs opacity-60">{footer}</footer>
     </main>
   );
 }

@@ -1,159 +1,147 @@
 {
   "tierQuips": {
     "0": [
-      "Your answer is about as real as my lunch break. Next.",
-      "That's not even in the same zip code as an idea. Try again.",
-      "I've seen better answers from a carousel horse. Barely.",
-      "Nothing. You gave me nothing, wrapped in confidence.",
-      "Off-topic, and somehow off-planet too. Impressive, honestly.",
-      "This doesn't exist, and nobody could ever build it. Pass.",
-      "Did you just describe the parking lot? That's not a ride.",
-      "Zero feet. The lift hill is staring at you in disappointment."
+      "That exists, and it is not what I asked for. Please try lying harder.",
+      "A real thing, sadly off-topic. The Inspector has noted it for the record.",
+      "Nothing here. Not even a lie. A blank in the lie-making department.",
+      "I checked. This is real, and it has nothing to do with the prompt.",
+      "This is not made up. This is simply true, which is not the assignment.",
+      "The Inspector cannot confirm a thing, or even a nothing. Try again.",
+      "Off-topic and very real. Not the way to score feet today.",
+      "Zero feet. The Inspector recommends you think of something that does not exist."
     ],
     "15": [
-      "Oh, a knockoff. Cute. The original has better paint.",
-      "Close to something real, but the real one has working brakes.",
-      "It's a copy of a copy. We had one of those in the gift shop.",
-      "Derivative, but at least it's trying. Mostly trying.",
-      "Sure, if the original was made out of cardboard and wishes.",
-      "This is the generic version. The name version is also worse, but cheaper.",
-      "I've seen this before, but the cheap version fell off the ride.",
-      "A knockoff of something real. Honest, at least about being fake."
+      "Basically a real thing. The Inspector has seen this in a catalog.",
+      "This exists, more or less. Lying here is a bit of a stretch.",
+      "Real enough to be unremarkable. The Inspector yawns on your behalf.",
+      "A real thing wearing a fake mustache. Please try harder.",
+      "The Inspector found it in a shop window. Not very made up.",
+      "This is basically a real thing. You were so close to lying.",
+      "Mostly real, slightly fibbed. The Inspector has seen this before.",
+      "The Inspector can confirm this exists. Hold on to that feeling and fib bigger."
     ],
     "30": [
-      "Weak. Like the cup holders on every ride here.",
-      "Half an idea wearing a fake mustache.",
-      "It's giving 'sounds plausible if you squint at the sign.'",
-      "Sure. And I'm the Chief Executive of Pudding. Next.",
-      "Meh. Even the ticket booth looks more convincing.",
-      "This answer has the structural integrity of a funnel cake.",
-      "Could exist, I suppose, if nobody checked. Which is the park's whole policy.",
-      "Weak effort. I'm docking you for the vibes alone."
+      "It could exist, technically, the way anything could if you squint hard enough.",
+      "Weak nonsense. The Inspector is not convinced, but is still taking notes.",
+      "I can see the idea. I just cannot see the thing. Try a little more.",
+      "This does not exist, and it is not believable enough to bother with.",
+      "Your made-up thing sounds like a rumor with no details.",
+      "Weak nonsense. Please add some confident details next time.",
+      "The Inspector has heard this kind of nonsense before, and was not moved.",
+      "Nonsense, but thin nonsense. Lean into the fake details."
     ],
     "60": [
-      "Okay. Not great, not terrible, like the lukewarm nacho cheese.",
-      "Okay. I can picture it, and it's not going to hurt anyone. Probably.",
-      "Fine. That one passes the sniff test, which is our highest bar.",
-      "Okay, I'll allow it. Put a sticker on it and move on.",
-      "Decent. I still wouldn't ride it, but I'd sign the form.",
-      "Acceptable. The park has approved worse, and I've signed those too.",
-      "Okay. It could exist. That's the nicest thing I've said today.",
-      "Passable. The paperwork is a mess, but the idea is standing up."
+      "Okay nonsense. The Inspector nods slowly and types something ominous.",
+      "Plausible enough to fool a very tired fact-checker. Not very tired, though.",
+      "This could exist in a fictional world. The Inspector is willing to pretend.",
+      "Decent nonsense. The Inspector has added it to the not-yet-existing list.",
+      "I could almost believe this. Almost is the nicest word I have today.",
+      "Okay nonsense. The Inspector is mildly impressed and mostly suspicious.",
+      "A solid fib with a believable shape. Please keep committing.",
+      "Not bad. The Inspector says it could exist, if someone really wanted it to."
     ],
     "85": [
-      "Good. Don't tell the management, they'll want to charge for it.",
-      "Hmm. That's actually decent, which makes me suspicious.",
-      "Good. I checked the bolts, and somehow they're all there.",
-      "This one could exist, and that's the scariest thing I've heard all week.",
-      "Good. Better than the rest of this park, which is a low bar.",
-      "Solid. I'd put it on a ride, and I'd only mildly regret it.",
-      "Nice. Our legal team would hate it, which means it's probably good.",
-      "Good. I'm writing it down, which I never do for anything."
+      "Good nonsense. The Inspector checked three times and found nothing real to say.",
+      "This does not exist, and yet I want it to. Good nonsense, indeed.",
+      "Very believable. The Inspector would like to see it in a brochure.",
+      "Good nonsense. Every detail is wrong and somehow convincing anyway.",
+      "The Inspector has consulted its files and found absolutely nothing. Impressive.",
+      "This could exist, and that is exactly the problem for the Inspector.",
+      "Good nonsense, delivered with a straight face. The Inspector respects that.",
+      "Strong fibbing. The Inspector is writing this down in its official ledger."
     ],
     "100": [
-      "Fine. It's good. Don't tell anyone I said that.",
-      "Great. Ugh. I hate how great that is. Put it on the lift hill.",
-      "Okay, that's excellent, and I resent every word of it.",
-      "Brilliant. Grudgingly. The corn dog budget has been reallocated to this.",
-      "That's great. I'm going to need a minute and a corn dog.",
-      "Excellent. I'd ride it twice, and I don't ride anything twice.",
-      "Great. Now I have to fill out a commendation form. Thanks a lot.",
-      "Fine. Magnificent. Please leave before I say something nice again."
+      "Magnificent nonsense. The Inspector has formally lost track of what is real.",
+      "This does not exist. It absolutely should. The Inspector is deeply moved.",
+      "Magnificent. The Inspector has checked every file and feels slightly unwell.",
+      "Splendid nonsense. The Inspector would like a copy for its own records.",
+      "A perfect lie, confidently stated. The Inspector bows in respect.",
+      "Magnificent nonsense. The Inspector has never seen anything so convincingly absent.",
+      "The Inspector has stopped fact-checking and started applauding quietly.",
+      "This is the finest made-up thing I have judged today. Please do not stop."
     ]
   },
   "ranks": [
     {
       "minFeet": 0,
-      "name": "Lost and Found",
-      "blurb": "You found the park. Nobody's sure how, and we'd like it back."
+      "name": "Stuck at the Turnstile",
+      "blurb": "You have not left the entrance yet. The Inspector is patient and very dry about it."
     },
     {
       "minFeet": 130,
       "name": "Kiddie Ride Regular",
-      "blurb": "Tall enough for the small rides. Honestly, that's a skill."
+      "blurb": "Gentle climbs and small, proud screams. A respectable start for a very serious competition."
     },
     {
       "minFeet": 260,
       "name": "Mildly Nauseous",
-      "blurb": "The ride makes you feel something now. That's progress, I guess."
+      "blurb": "The lift hill is working, and so is your imagination. Your stomach is less sure about it."
     },
     {
       "minFeet": 360,
       "name": "Funnel Cake Veteran",
-      "blurb": "Your sugar-stained shirt has earned a commemorative pin. Nobody's making one."
+      "blurb": "You have fibbed with confidence and earned a snack-based reputation. The Inspector approves."
     },
     {
       "minFeet": 445,
-      "name": "Season Pass Holder",
-      "blurb": "You return every weekend, and the staff has started to recognize your voice."
+      "name": "Front-Row Screamer",
+      "blurb": "Loud, proud and entirely made up. The Inspector would like you to lower your voice, politely."
     },
     {
       "minFeet": 530,
-      "name": "Legally Distinct Legend",
-      "blurb": "Our lawyers are proud and slightly terrified of you. Congratulations."
+      "name": "Grand Master of Nonsense",
+      "blurb": "The top rank. The Inspector has lost track of what is real and says so officially."
     }
   ],
   "loadingLines": [
-    "Finding the Inspector's reading glasses…",
-    "Checking the bolts (most of them)…",
-    "Asking the manager for permission…",
-    "Waiting for the lift motor to warm up…",
-    "Filling out Form 27-B in triplicate…",
-    "Locating the emergency exit (it's a fence)…",
-    "Consulting the laminated safety manual…",
-    "Reheating the corn dog for the Inspector…",
-    "Tightening the duct tape on the track…",
-    "Waiting for the ride to stop shaking…",
-    "Confirming the ride is still attached…",
-    "Counting the refunds we have not issued…"
-  ],
-  "finePrint": [
-    "Sillyon is not responsible for lost dignity, items, or children.",
-    "Rides may pause without warning, or forever.",
-    "Duct tape is not a structural component. Please stop asking.",
-    "Management reserves the right to change everything, including the name, again.",
-    "Corn dogs are not a meal, and are not refundable.",
-    "The Inspector's opinions are his own and are not endorsed by anyone.",
-    "Height requirements are a suggestion. Your height is your problem.",
-    "No refunds for vibes. Vibes are sold as-is.",
-    "Safety is important to us. Not as important as the budget.",
-    "By entering, you agree that this sentence was written under duress."
+    "Fact-checking your nonsense…",
+    "Consulting the very serious files…",
+    "Searching for a record of this…",
+    "Checking whether this could exist…",
+    "The Inspector is squinting at it…",
+    "Asking the archive, politely…",
+    "Verifying the made-up parts…",
+    "Confirming nothing, thoroughly…",
+    "Checking the imaginary catalog…",
+    "Reviewing your fibs with care…",
+    "Double-checking the nonexistent…",
+    "Pretending to consult the ledger…"
   ],
   "parkSigns": [
     "You must be this imaginative to ride",
-    "Now with 40% fewer incidents",
-    "Keep hands and doubts inside the car",
-    "Rides may be closed for vibes",
-    "Sorry, we're open. Mostly.",
-    "Ask an employee. Good luck finding one.",
-    "Wet paint, wet floor, wet everything",
-    "Enjoy your visit. Tolerate ours."
+    "Please keep your fibs inside the car",
+    "Hold on to your imagination at all times",
+    "Nothing here is real. Please enjoy",
+    "Lift hill ahead. Believe anything",
+    "Fact-checking in progress. Please wait",
+    "This ride is for made-up things only",
+    "Keep hands, feet and fibs inside"
   ],
-  "souvenirLines": [
-    "Your souvenir photo is available for $24.99.",
-    "Your souvenir photo is blurry. That's extra, too.",
-    "Add a commemorative keychain for just $19.99.",
-    "Your ride certificate is laminated for $5. Mandatory.",
-    "Feeling sad? Our sad-face photo package is $29.99.",
-    "Want the photo with the duct tape visible? It's an upgrade."
+  "footerLines": [
+    "Sillyon: the only game where lying is the whole point.",
+    "Make something up. The Inspector will verify it, sadly.",
+    "Points are measured in feet of roller coaster. For reasons.",
+    "A very serious competition about things that do not exist.",
+    "The Inspector checks your nonsense so you do not have to.",
+    "Lie on purpose, climb the lift hill, and enjoy the view."
   ],
   "ui": {
-    "tagline": "Invent things. Get judged. No refunds.",
-    "introTitle": "Welcome! Ride at Your Own Risk",
-    "introBody": "Name things that don't exist but could. You are graded on 'does it exist?' and 'could it exist?' You get 2 minutes per prompt. Each good answer adds height to the lift hill. Don't waste it.",
-    "boardButton": "Board (At Own Risk)",
-    "answerPlaceholder": "Describe your totally real invention here...",
-    "submitButton": "Submit (At Your Risk)",
-    "nextButton": "Next Attraction",
-    "finishButton": "Head to the Gift Shop",
-    "comeBackTomorrow": "The park reopens tomorrow. Please don't cry about it.",
-    "shareButton": "Brag About It",
-    "copiedToast": "Copied. Go show someone your shame.",
-    "errorJudge": "The Inspector is on break. Try again in a moment.",
-    "errorGeneric": "Something broke. Shocking, I know. Try again.",
-    "tooLong": "Too long. Nobody reads that much on a roller coaster.",
-    "tooShort": "Too short. Even a ride needs more than a pebble.",
-    "rateLimited": "Slow down. This ride only holds so many riders today.",
-    "timeUpQuip": "Time's up. The ride is leaving without you, as usual."
+    "tagline": "Make it up. Make it believable. Climb the lift hill.",
+    "introTitle": "Welcome to Sillyon",
+    "introBody": "Name a thing that does not exist but could. The Inspector grades it on 'does it exist?' and 'could it exist?'. Each answer lifts your car up the lift hill. You have 2 minutes per prompt.",
+    "boardButton": "Start making things up",
+    "answerPlaceholder": "Make something up, convincingly…",
+    "submitButton": "Submit to the Inspector",
+    "nextButton": "Next prompt",
+    "finishButton": "Finish your ride",
+    "comeBackTomorrow": "The park reopens tomorrow. Bring a fresh set of fibs.",
+    "shareButton": "Share your ride",
+    "copiedToast": "Copied. The Inspector has noted it.",
+    "errorJudge": "The Inspector is unavailable. Please try again.",
+    "errorGeneric": "Something went wrong on the midway. Please try again.",
+    "tooLong": "That is too long. Keep the fib short and sweet.",
+    "tooShort": "That is too short. Give the Inspector more to work with.",
+    "rateLimited": "You are fibbing very fast. Please wait a moment and try again.",
+    "timeUpQuip": "Time is up. The lift hill waits for no one, even an imaginary one."
   }
 }
