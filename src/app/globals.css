@@ -1,26 +1,120 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  --color-cream: #fff6e5;
+  --color-paper: #fffdf8;
+  --color-cherry: #d7263d;
+  --color-cherry-dark: #a81b2e;
+  --color-teal: #1b998b;
+  --color-navy: #2e294e;
+  --color-gold: #f4b942;
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-cream);
+  /* Circus-tent stripes along the top */
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--color-cherry) 0 40px,
+    var(--color-cream) 40px 80px
+  );
+  background-size: 100% 14px;
+  background-repeat: no-repeat;
+  color: var(--color-navy);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+/* Ticket stub: notched sides */
+.ticket {
+  background: var(--color-paper);
+  border: 2px dashed color-mix(in srgb, var(--color-navy) 25%, transparent);
+  border-radius: 14px;
+  position: relative;
+}
+.ticket::before,
+.ticket::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 22px;
+  height: 22px;
+  margin-top: -11px;
+  border-radius: 50%;
+  background: var(--color-cream);
+}
+.ticket::before { left: -12px; }
+.ticket::after { right: -12px; }
+
+/* Marquee bulbs */
+.bulbs {
+  background-image: radial-gradient(circle, var(--color-gold) 3px, transparent 3.5px);
+  background-size: 16px 8px;
+  height: 8px;
+  animation: blink 1.2s steps(2) infinite;
+}
+@keyframes blink { 50% { opacity: 0.45; } }
+
+@keyframes pop {
+  0% { transform: scale(0.85) rotate(-2deg); opacity: 0; }
+  70% { transform: scale(1.03) rotate(1deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0); }
+}
+.pop { animation: pop 0.45s ease-out both; }
+
+/* Marquee title glow */
+.marquee { text-shadow: 3px 3px 0 var(--color-gold), 6px 6px 0 color-mix(in srgb, var(--color-navy) 20%, transparent); }
+
+/* Verdict rubber stamp */
+@keyframes stamp {
+  0% { transform: scale(2.2) rotate(-14deg); opacity: 0; }
+  60% { transform: scale(0.92) rotate(-5deg); opacity: 1; }
+  100% { transform: scale(1) rotate(-4deg); }
+}
+.stamp { animation: stamp 0.5s cubic-bezier(.2,1.4,.4,1) 0.15s both; }
+
+@keyframes slide-in {
+  from { transform: translateY(14px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+.slide-in { animation: slide-in 0.4s ease-out both; }
+
+@keyframes meter { from { transform: scaleX(0); } }
+.meter-fill { transform-origin: left; animation: meter 0.9s cubic-bezier(.3,1.2,.5,1) 0.4s both; }
+
+@keyframes confetti {
+  0% { top: -10px; opacity: 1; }
+  100% { top: 110%; opacity: 0.6; transform: rotate(540deg) translateX(20px); }
+}
+.confetti { position: absolute; top: -10px; height: 10px; border-radius: 2px; animation: confetti 2s ease-in both; }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+.spin-slow { animation: spin 70s linear infinite; }
+.spin-fast .spin-slow { animation-duration: 2.5s; }
+
+@keyframes chain { to { stroke-dashoffset: -14; } }
+.chain { animation: chain 0.9s linear infinite; }
+
+@keyframes drift { 0%,100% { transform: translateX(0); } 50% { transform: translateX(18px); } }
+.drift { animation: drift 9s ease-in-out infinite; }
+.drift-slow { animation-duration: 14s; }
+
+@keyframes sway { 0%,100% { transform: rotate(-0.6deg); } 50% { transform: rotate(0.6deg); } }
+.sway { animation: sway 4s ease-in-out infinite; transform-origin: top center; }
+
+@keyframes wave { 0%,100% { transform: skewY(0); } 50% { transform: skewY(8deg); } }
+.flag-wave { animation: wave 1.4s ease-in-out infinite; transform-box: fill-box; transform-origin: left; }
+
+@keyframes wiggle { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+.wiggle { animation: wiggle 0.25s linear infinite; }
+
+@keyframes pulse { 50% { transform: scale(1.12); } }
+.pulse { display: inline-block; animation: pulse 0.8s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .pulse, .bulbs, .pop, .stamp, .slide-in, .meter-fill, .confetti, .spin-slow, .chain, .drift, .sway, .flag-wave, .wiggle {
+    animation: none;
+  }
+  .confetti { display: none; }
 }

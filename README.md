@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sillyon 🎢
 
-## Getting Started
+A daily game: answer 3 "Name a …" prompts (2 minutes each) with something that **doesn't exist but sounds like it should**.
+The Inspector (Claude Haiku 5.5) grades each answer on two axes — does it exist? and could it exist? — up to 100 ft each, lifting your coaster car up the lift hill (max 600 ft).
 
-First, run the development server:
-
+## Run locally
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev          # http://localhost:3000
 ```
+Without an API key the game uses a **mock judge** (random-ish scores) so you can play-test the UI.
+For the real judge, create `.env.local` (git-ignored) containing `ANTHROPIC_API_KEY=sk-ant-...`.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Layout
+- `content/questions.json` — daily prompts (cycles if there are fewer days than elapsed). Puzzle #1 = 2026-12-13 (launch day). In dev, add `?day=N` to play any day.
+- `content/copy.json` — Inspector voice copy, ranks, loading lines.
+- `evals/calibration.json` — labelled answers for tuning the judge; run `npm run eval`.
+- `src/lib/judge.ts` — judge prompt + calls (web search only when the first pass is unsure).
+- `src/lib/scoring.ts` — tier mapping (the model reports observations; code picks the tier).
+- `specs/` — handoff specs for generating content with cheaper models.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deploy (Vercel)
+1. Push to a GitHub repo, import it at vercel.com/new (framework auto-detected).
+2. Add env var `ANTHROPIC_API_KEY` in Project → Settings → Environment Variables.
+3. Set a monthly spend limit on the key in the Anthropic Console — that's the cost ceiling.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Progress is stored in each player's browser (no accounts, no database).

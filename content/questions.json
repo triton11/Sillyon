@@ -1,0 +1,695 @@
+{
+  "version": 1,
+  "days": [
+    {
+      "day": 1,
+      "questions": [
+        {
+          "id": "d001-q1",
+          "prompt": "Name something that flies",
+          "difficulty": "easy",
+          "domain": "objects"
+        },
+        {
+          "id": "d001-q2",
+          "prompt": "Name a tool used by beekeepers",
+          "difficulty": "medium",
+          "domain": "tools"
+        },
+        {
+          "id": "d001-q3",
+          "prompt": "Name a piece of exercise equipment",
+          "difficulty": "hard",
+          "domain": "sports"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "questions": [
+        {
+          "id": "d002-q1",
+          "prompt": "Name something that can be burned",
+          "difficulty": "easy",
+          "domain": "objects"
+        },
+        {
+          "id": "d002-q2",
+          "prompt": "Name a gadget for camping",
+          "difficulty": "medium",
+          "domain": "inventions"
+        },
+        {
+          "id": "d002-q3",
+          "prompt": "Name an Olympic sport",
+          "difficulty": "hard",
+          "domain": "sports"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "questions": [
+        {
+          "id": "d003-q1",
+          "prompt": "Name a breakfast food",
+          "difficulty": "easy",
+          "domain": "food"
+        },
+        {
+          "id": "d003-q2",
+          "prompt": "Name an instrument in an orchestra",
+          "difficulty": "medium",
+          "domain": "music"
+        },
+        {
+          "id": "d003-q3",
+          "prompt": "Name a dog breed",
+          "difficulty": "hard",
+          "domain": "creatures"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "questions": [
+        {
+          "id": "d004-q1",
+          "prompt": "Name a toy for toddlers",
+          "difficulty": "easy",
+          "domain": "toys"
+        },
+        {
+          "id": "d004-q2",
+          "prompt": "Name a type of weather event",
+          "difficulty": "medium",
+          "domain": "weather"
+        },
+        {
+          "id": "d004-q3",
+          "prompt": "Name a cheese",
+          "difficulty": "hard",
+          "domain": "food"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "questions": [
+        {
+          "id": "d005-q1",
+          "prompt": "Name something that glows",
+          "difficulty": "easy",
+          "domain": "objects"
+        },
+        {
+          "id": "d005-q2",
+          "prompt": "Name a famous type of bridge design",
+          "difficulty": "medium",
+          "domain": "buildings"
+        },
+        {
+          "id": "d005-q3",
+          "prompt": "Name a chemical element",
+          "difficulty": "hard",
+          "domain": "science"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "questions": [
+        {
+          "id": "d006-q1",
+          "prompt": "Name a board game",
+          "difficulty": "easy",
+          "domain": "games"
+        },
+        {
+          "id": "d006-q2",
+          "prompt": "Name a pastry sold at a bakery",
+          "difficulty": "medium",
+          "domain": "food"
+        },
+        {
+          "id": "d006-q3",
+          "prompt": "Name a hand tool used in a woodworking shop",
+          "difficulty": "hard",
+          "domain": "tools"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "questions": [
+        {
+          "id": "d007-q1",
+          "prompt": "Name a sport played with a ball",
+          "difficulty": "easy",
+          "domain": "sports"
+        },
+        {
+          "id": "d007-q2",
+          "prompt": "Name a gadget that helps you sleep better",
+          "difficulty": "medium",
+          "domain": "inventions"
+        },
+        {
+          "id": "d007-q3",
+          "prompt": "Name a kitchen appliance",
+          "difficulty": "hard",
+          "domain": "home"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "questions": [
+        {
+          "id": "d008-q1",
+          "prompt": "Name a sea creature",
+          "difficulty": "easy",
+          "domain": "creatures"
+        },
+        {
+          "id": "d008-q2",
+          "prompt": "Name a soup served with bread",
+          "difficulty": "medium",
+          "domain": "food"
+        },
+        {
+          "id": "d008-q3",
+          "prompt": "Name a card game played with a standard deck",
+          "difficulty": "hard",
+          "domain": "games"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "questions": [
+        {
+          "id": "d009-q1",
+          "prompt": "Name a vehicle with wheels",
+          "difficulty": "easy",
+          "domain": "vehicles"
+        },
+        {
+          "id": "d009-q2",
+          "prompt": "Name a hat worn for a specific job",
+          "difficulty": "medium",
+          "domain": "fashion"
+        },
+        {
+          "id": "d009-q3",
+          "prompt": "Name a type of sandwich",
+          "difficulty": "hard",
+          "domain": "food"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "questions": [
+        {
+          "id": "d010-q1",
+          "prompt": "Name a stuffed toy",
+          "difficulty": "easy",
+          "domain": "toys"
+        },
+        {
+          "id": "d010-q2",
+          "prompt": "Name a flower that grows in gardens",
+          "difficulty": "medium",
+          "domain": "plants"
+        },
+        {
+          "id": "d010-q3",
+          "prompt": "Name a stringed instrument",
+          "difficulty": "hard",
+          "domain": "music"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "questions": [
+        {
+          "id": "d011-q1",
+          "prompt": "Name a cold drink",
+          "difficulty": "easy",
+          "domain": "drink"
+        },
+        {
+          "id": "d011-q2",
+          "prompt": "Name a gadget for a bicycle",
+          "difficulty": "medium",
+          "domain": "inventions"
+        },
+        {
+          "id": "d011-q3",
+          "prompt": "Name a martial art",
+          "difficulty": "hard",
+          "domain": "sports"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "questions": [
+        {
+          "id": "d012-q1",
+          "prompt": "Name something that makes noise",
+          "difficulty": "easy",
+          "domain": "objects"
+        },
+        {
+          "id": "d012-q2",
+          "prompt": "Name a festival held at night",
+          "difficulty": "medium",
+          "domain": "holidays"
+        },
+        {
+          "id": "d012-q3",
+          "prompt": "Name a breed of cat",
+          "difficulty": "hard",
+          "domain": "creatures"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "questions": [
+        {
+          "id": "d013-q1",
+          "prompt": "Name something that floats",
+          "difficulty": "easy",
+          "domain": "objects"
+        },
+        {
+          "id": "d013-q2",
+          "prompt": "Name a dessert served at birthdays",
+          "difficulty": "medium",
+          "domain": "food"
+        },
+        {
+          "id": "d013-q3",
+          "prompt": "Name a power tool",
+          "difficulty": "hard",
+          "domain": "tools"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "questions": [
+        {
+          "id": "d014-q1",
+          "prompt": "Name a playground game",
+          "difficulty": "easy",
+          "domain": "games"
+        },
+        {
+          "id": "d014-q2",
+          "prompt": "Name a houseplant",
+          "difficulty": "medium",
+          "domain": "plants"
+        },
+        {
+          "id": "d014-q3",
+          "prompt": "Name a pasta shape",
+          "difficulty": "hard",
+          "domain": "food"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "questions": [
+        {
+          "id": "d015-q1",
+          "prompt": "Name a job that involves animals",
+          "difficulty": "easy",
+          "domain": "jobs"
+        },
+        {
+          "id": "d015-q2",
+          "prompt": "Name a ride at an amusement park",
+          "difficulty": "medium",
+          "domain": "vehicles"
+        },
+        {
+          "id": "d015-q3",
+          "prompt": "Name a sport played on ice",
+          "difficulty": "hard",
+          "domain": "sports"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "questions": [
+        {
+          "id": "d016-q1",
+          "prompt": "Name something you wear on your feet",
+          "difficulty": "easy",
+          "domain": "fashion"
+        },
+        {
+          "id": "d016-q2",
+          "prompt": "Name a breakfast cereal",
+          "difficulty": "medium",
+          "domain": "food"
+        },
+        {
+          "id": "d016-q3",
+          "prompt": "Name a piece of playground equipment",
+          "difficulty": "hard",
+          "domain": "toys"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "questions": [
+        {
+          "id": "d017-q1",
+          "prompt": "Name an insect",
+          "difficulty": "easy",
+          "domain": "creatures"
+        },
+        {
+          "id": "d017-q2",
+          "prompt": "Name a tool used by gardeners",
+          "difficulty": "medium",
+          "domain": "tools"
+        },
+        {
+          "id": "d017-q3",
+          "prompt": "Name a flavor of ice cream",
+          "difficulty": "hard",
+          "domain": "food"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "questions": [
+        {
+          "id": "d018-q1",
+          "prompt": "Name a gadget with a screen",
+          "difficulty": "easy",
+          "domain": "inventions"
+        },
+        {
+          "id": "d018-q2",
+          "prompt": "Name a team sport played indoors",
+          "difficulty": "medium",
+          "domain": "sports"
+        },
+        {
+          "id": "d018-q3",
+          "prompt": "Name a herb used in cooking",
+          "difficulty": "hard",
+          "domain": "plants"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "questions": [
+        {
+          "id": "d019-q1",
+          "prompt": "Name a toy with wheels",
+          "difficulty": "easy",
+          "domain": "toys"
+        },
+        {
+          "id": "d019-q2",
+          "prompt": "Name a hot beverage",
+          "difficulty": "medium",
+          "domain": "drink"
+        },
+        {
+          "id": "d019-q3",
+          "prompt": "Name a wind instrument",
+          "difficulty": "hard",
+          "domain": "music"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "questions": [
+        {
+          "id": "d020-q1",
+          "prompt": "Name something that is sticky",
+          "difficulty": "easy",
+          "domain": "objects"
+        },
+        {
+          "id": "d020-q2",
+          "prompt": "Name a game played at a party",
+          "difficulty": "medium",
+          "domain": "games"
+        },
+        {
+          "id": "d020-q3",
+          "prompt": "Name a kitchen utensil",
+          "difficulty": "hard",
+          "domain": "home"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "questions": [
+        {
+          "id": "d021-q1",
+          "prompt": "Name an animal with a tail",
+          "difficulty": "easy",
+          "domain": "creatures"
+        },
+        {
+          "id": "d021-q2",
+          "prompt": "Name a street food",
+          "difficulty": "medium",
+          "domain": "food"
+        },
+        {
+          "id": "d021-q3",
+          "prompt": "Name a fabric used for clothing",
+          "difficulty": "hard",
+          "domain": "fashion"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "questions": [
+        {
+          "id": "d022-q1",
+          "prompt": "Name something you can build with",
+          "difficulty": "easy",
+          "domain": "toys"
+        },
+        {
+          "id": "d022-q2",
+          "prompt": "Name a type of boat",
+          "difficulty": "medium",
+          "domain": "vehicles"
+        },
+        {
+          "id": "d022-q3",
+          "prompt": "Name a fruit",
+          "difficulty": "hard",
+          "domain": "plants"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "questions": [
+        {
+          "id": "d023-q1",
+          "prompt": "Name something people collect",
+          "difficulty": "easy",
+          "domain": "objects"
+        },
+        {
+          "id": "d023-q2",
+          "prompt": "Name a winter sport",
+          "difficulty": "medium",
+          "domain": "sports"
+        },
+        {
+          "id": "d023-q3",
+          "prompt": "Name a type of candy",
+          "difficulty": "hard",
+          "domain": "food"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "questions": [
+        {
+          "id": "d024-q1",
+          "prompt": "Name a machine with moving parts",
+          "difficulty": "easy",
+          "domain": "inventions"
+        },
+        {
+          "id": "d024-q2",
+          "prompt": "Name a dance performed at celebrations",
+          "difficulty": "medium",
+          "domain": "customs"
+        },
+        {
+          "id": "d024-q3",
+          "prompt": "Name a household cleaning tool",
+          "difficulty": "hard",
+          "domain": "home"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "questions": [
+        {
+          "id": "d025-q1",
+          "prompt": "Name a sweet treat",
+          "difficulty": "easy",
+          "domain": "food"
+        },
+        {
+          "id": "d025-q2",
+          "prompt": "Name a toy that needs batteries",
+          "difficulty": "medium",
+          "domain": "toys"
+        },
+        {
+          "id": "d025-q3",
+          "prompt": "Name a video game genre",
+          "difficulty": "hard",
+          "domain": "games"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "questions": [
+        {
+          "id": "d026-q1",
+          "prompt": "Name a creature that lives in a forest",
+          "difficulty": "easy",
+          "domain": "creatures"
+        },
+        {
+          "id": "d026-q2",
+          "prompt": "Name a tool used by painters",
+          "difficulty": "medium",
+          "domain": "tools"
+        },
+        {
+          "id": "d026-q3",
+          "prompt": "Name a type of bread",
+          "difficulty": "hard",
+          "domain": "food"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "questions": [
+        {
+          "id": "d027-q1",
+          "prompt": "Name something that is round",
+          "difficulty": "easy",
+          "domain": "objects"
+        },
+        {
+          "id": "d027-q2",
+          "prompt": "Name a piece of gear used in skiing",
+          "difficulty": "medium",
+          "domain": "sports"
+        },
+        {
+          "id": "d027-q3",
+          "prompt": "Name a carnival game",
+          "difficulty": "hard",
+          "domain": "games"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "questions": [
+        {
+          "id": "d028-q1",
+          "prompt": "Name something that uses electricity",
+          "difficulty": "easy",
+          "domain": "inventions"
+        },
+        {
+          "id": "d028-q2",
+          "prompt": "Name a type of tree",
+          "difficulty": "medium",
+          "domain": "plants"
+        },
+        {
+          "id": "d028-q3",
+          "prompt": "Name a TV game show",
+          "difficulty": "hard",
+          "domain": "media"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "questions": [
+        {
+          "id": "d029-q1",
+          "prompt": "Name a school supply",
+          "difficulty": "easy",
+          "domain": "school"
+        },
+        {
+          "id": "d029-q2",
+          "prompt": "Name an office gadget",
+          "difficulty": "medium",
+          "domain": "work"
+        },
+        {
+          "id": "d029-q3",
+          "prompt": "Name a type of cookie",
+          "difficulty": "hard",
+          "domain": "food"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "questions": [
+        {
+          "id": "d030-q1",
+          "prompt": "Name a nocturnal animal",
+          "difficulty": "easy",
+          "domain": "creatures"
+        },
+        {
+          "id": "d030-q2",
+          "prompt": "Name a holiday tradition",
+          "difficulty": "medium",
+          "domain": "holidays"
+        },
+        {
+          "id": "d030-q3",
+          "prompt": "Name a piece of furniture",
+          "difficulty": "hard",
+          "domain": "home"
+        }
+      ]
+    }
+  ]
+}
